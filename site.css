@@ -595,3 +595,6 @@ section.phase + section.phase {
 
   @page { margin: 0.7in; }
 }
+
+/* Pricing: four cards on wide screens (minutes-only plus three plans) */
+#pricing .grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
