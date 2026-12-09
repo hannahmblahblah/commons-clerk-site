@@ -224,6 +224,10 @@ ol.steps li { margin: 10px 0; }
 
 .tier ul { flex: 1; }
 
+.tier > .btn { align-self: flex-start; margin-top: 16px; }
+
+.tier > .note { margin-top: 10px; font-size: 14px; }
+
 .tier.featured { border: 2px solid var(--accent); }
 
 .tag {
